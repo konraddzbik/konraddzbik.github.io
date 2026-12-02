@@ -163,6 +163,8 @@
   // === ACTIVE NAV LINK ===
   feature('nav', () => {
     const navLinks = document.querySelectorAll('.nav-link');
+    // A thin band under the navbar: a section becomes active when it enters the band.
+    // A ratio threshold would never fire for sections taller than the band (Talks, Workshops).
     const navObserver = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (!entry.isIntersecting) return;
@@ -173,7 +175,7 @@
           else link.removeAttribute('aria-current');
         });
       });
-    }, { threshold: 0.3, rootMargin: '-80px 0px -50% 0px' });
+    }, { threshold: 0, rootMargin: '-80px 0px -60% 0px' });
 
     document.querySelectorAll('section[id]').forEach(section => navObserver.observe(section));
   });
