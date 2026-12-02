@@ -799,6 +799,7 @@
         <a href="#projects" class="nav-link text-secondary hover:text-primary">Projects</a>
         <a href="#open-skills" class="nav-link text-secondary hover:text-primary">Open Skills</a>
         <a href="#articles" class="nav-link text-secondary hover:text-primary">Articles</a>
+        <a href="#talks" class="nav-link text-secondary hover:text-primary">Talks</a>
         <a href="#workshops" class="nav-link text-secondary hover:text-primary">Workshops</a>
         <a href="#certifications" class="nav-link text-secondary hover:text-primary">Certifications</a>
         <a href="#contact" class="nav-link text-secondary hover:text-primary">Contact</a>
@@ -834,6 +835,7 @@
         <a href="#projects" class="nav-link text-secondary hover:text-primary py-1">Projects</a>
         <a href="#open-skills" class="nav-link text-secondary hover:text-primary py-1">Open Skills</a>
         <a href="#articles" class="nav-link text-secondary hover:text-primary py-1">Articles</a>
+        <a href="#talks" class="nav-link text-secondary hover:text-primary py-1">Talks</a>
         <a href="#workshops" class="nav-link text-secondary hover:text-primary py-1">Workshops</a>
         <a href="#certifications" class="nav-link text-secondary hover:text-primary py-1">Certifications</a>
         <a href="#contact" class="nav-link text-secondary hover:text-primary py-1">Contact</a>
@@ -909,7 +911,7 @@
                 <svg aria-hidden="true" focusable="false" class="w-5 h-5 text-indigo-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
                 <div>
                   <p class="font-semibold text-primary text-sm">Community</p>
-                  <p class="text-xs text-muted">5 meetups in 10 weeks · 195 attendees</p>
+                  <p class="text-xs text-muted">Open mAIc · 10 editions · 195+ attendees</p>
                 </div>
               </div>
               <div class="flex items-start gap-3">
@@ -936,11 +938,11 @@
     <section class="reveal" aria-label="Impact in numbers">
       <div id="impact-stats" class="flex flex-wrap justify-center gap-6 md:gap-8">
         <div class="glass rounded-xl px-8 py-6 text-center min-w-[140px]">
-          <div class="stat-number text-primary" data-target="7" data-group="impact">7</div>
-          <div class="text-sm text-muted mt-1">workshops delivered</div>
+          <div class="stat-number text-primary" data-target="12" data-group="impact">12</div>
+          <div class="text-sm text-muted mt-1">workshops &amp; meetups</div>
         </div>
         <div class="glass rounded-xl px-8 py-6 text-center min-w-[140px]">
-          <div class="stat-number text-primary" data-target="195" data-group="impact">195</div>
+          <div class="stat-number text-primary" data-target="195" data-suffix="+" data-group="impact">195+</div>
           <div class="text-sm text-muted mt-1">people trained</div>
         </div>
         <div class="glass rounded-xl px-8 py-6 text-center min-w-[140px]">
@@ -1132,6 +1134,108 @@
 
     <div class="section-divider"></div>
 
+    <!-- Talks -->
+    <section id="talks">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-primary reveal"><span class="section-heading">Talks</span></h2>
+      <p class="text-center text-secondary mb-12 max-w-3xl mx-auto reveal">
+        I speak about what it takes to trust AI in real work: evaluating skills and agents before they ship,
+        and keeping people in charge of the decisions AI helps with. My examples come from leading
+        <strong class="text-primary">the AI team at CSHARK</strong> and rolling Claude out across the whole company,
+        from developers and testers to PMs, marketing and finance.
+      </p>
+
+      <div class="grid gap-8 md:grid-cols-2 reveal">
+
+        <!-- Claude Community Wrocław #4 -->
+        <article class="glass workshop-card rounded-xl p-8 flex flex-col">
+          <div class="mb-3">
+            <span class="inline-block text-xs font-semibold px-3 py-1 rounded-full bg-indigo-600 text-white">Claude Community Wrocław #4</span>
+          </div>
+          <h3 class="text-2xl font-bold text-primary mb-1">Trust, but eval</h3>
+          <p class="text-secondary mb-2">From one skill to a team of agents, and proving each step actually works</p>
+          <p class="text-sm text-muted mb-4">
+            <time datetime="2026-10-20">2026-10-20</time> · Wroclaw · in English · 110 attendees
+          </p>
+
+          <p class="text-secondary leading-relaxed mb-6">
+            Everyone ships skills, plugins and multi-agent setups for Claude Code. Almost nobody can prove they
+            help, or say what one run costs. I walked up the autonomy ladder, from a bare prompt to a skill,
+            a plugin, a subagent and an agent team, and showed that every step needs the same three things:
+            a baseline, a grader and a budget.
+          </p>
+
+          <h4 class="text-lg font-semibold text-primary mb-3">Key ideas</h4>
+          <ul class="list-disc list-inside text-secondary space-y-1 mb-6">
+            <li>Evaluate a skill like code: same input with and without it, assertions first, then a calibrated LLM judge</li>
+            <li>Keep the eval cases in the repo next to the skill and run them on every change</li>
+            <li>An implementer / reviewer / tester agent team with a hard token budget that stops itself and reports</li>
+          </ul>
+
+          <div class="post-linkedin mt-auto">
+            <p class="text-secondary">Slides, promptbook and the eval flow:</p>
+            <a href="https://github.com/konraddzbik/claude-community-4-konrad/blob/main/Trust_but_eval_CCW4_EN.pdf" target="_blank" rel="noopener noreferrer" class="text-indigo-600 dark-indigo-link font-semibold hover:underline">
+              Slides (PDF) →
+            </a>
+            <span class="text-muted" aria-hidden="true"> · </span>
+            <a href="https://github.com/konraddzbik/claude-community-4-konrad" target="_blank" rel="noopener noreferrer" class="text-indigo-600 dark-indigo-link font-semibold hover:underline">
+              Talk materials on GitHub →
+            </a>
+          </div>
+        </article>
+
+        <!-- The AI Collective Wrocław: AI-Human Synergy -->
+        <article class="glass workshop-card rounded-xl p-8 flex flex-col">
+          <div class="mb-3">
+            <span class="inline-block text-xs font-semibold px-3 py-1 rounded-full bg-indigo-600 text-white">The AI Collective Wrocław</span>
+          </div>
+          <h3 class="text-2xl font-bold text-primary mb-1">From automation to symbiosis</h3>
+          <p class="text-secondary mb-2">How to decide with AI so it helps you grow, not just does the work for you</p>
+          <p lang="pl" class="text-sm text-muted italic mb-2">„Od automatyzacji do symbiozy. Jak decydować z AI, żeby nas rozwijała, a nie wyręczała”</p>
+          <p class="text-sm text-muted mb-4">
+            <time datetime="2026-10-28">2026-10-28</time> · AI-Human Synergy · Wroclaw · in Polish · speaker and co-organizer
+          </p>
+
+          <p class="text-secondary leading-relaxed mb-6">
+            When AI prepares not only code and text but also recommendations and decisions, it gets easy to stop
+            really deciding, and to stop learning. The worst mode sits in the middle: AI proposes, the human
+            approves. I showed when to hand work to AI and when to treat it as a sparring partner instead of an oracle.
+          </p>
+
+          <h4 class="text-lg font-semibold text-primary mb-3">Key ideas</h4>
+          <ul class="list-disc list-inside text-secondary space-y-1 mb-6">
+            <li>Three modes: automation, oracle and sparring partner</li>
+            <li>Automate repeatable, measurable work that is easy to reverse</li>
+            <li>For decisions someone will answer for: write your own answer first, then let AI attack it</li>
+            <li>Grounded in research on automation bias and AI sycophancy</li>
+          </ul>
+
+          <div class="post-linkedin mt-auto">
+            <p class="text-secondary">Companion skill for Claude, published with the talk:</p>
+            <a href="https://github.com/konraddzbik/sparring-partner-skill" target="_blank" rel="noopener noreferrer" class="text-indigo-600 dark-indigo-link font-semibold hover:underline">
+              sparring-partner skill on GitHub →
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="glass rounded-xl p-6 mt-8 text-center reveal">
+        <p class="text-sm text-secondary mb-4">Topics I can bring to your event</p>
+        <div class="flex flex-wrap justify-center gap-2 mb-5">
+          <span class="skill-pill skill-primary">Evals for skills and agents</span>
+          <span class="skill-pill skill-secondary">Deciding with AI</span>
+          <span class="skill-pill skill-secondary">Rolling out AI across a company</span>
+          <span class="skill-pill skill-secondary">Sovereign RAG on Bielik</span>
+        </div>
+        <a href="mailto:dzbik.konrad@gmail.com?subject=Speaking%20Inquiry" class="cta-btn">
+          <svg aria-hidden="true" focusable="false" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          Invite me to speak
+        </a>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
     <!-- Workshops (combined anchor for Eskadra + Open mAIc) -->
     <section id="workshops">
 
@@ -1176,7 +1280,7 @@
         <article class="glass workshop-card rounded-xl p-8">
           <h3 class="text-2xl font-bold text-primary mb-2">Mission 2 — Sovereign RAG on Bielik</h3>
           <p class="text-sm text-muted mb-4">
-            Date: TBD · hands-on · 3 hours · 30 participants
+            <time datetime="2026-05">May 2026</time> · Wroclaw · hands-on · 3 hours · 30 participants
           </p>
 
           <p class="text-secondary leading-relaxed mb-6">
@@ -1211,29 +1315,29 @@
       <div id="open-maic">
         <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-primary reveal"><span class="section-heading">Open mAIc Workshops</span></h2>
         <p class="text-center text-secondary mb-6 max-w-3xl mx-auto reveal">
-          5 meetups in 10 weeks. Started internal-only, ended with 20% external audience
-          (university students + industry partners).
-          Mixed crowd — developers, testers, PMs, marketing, finance — in one room.
-          ~60 min per session, 40% theory, 60% hands-on.
+          10 editions since February 2026. Started as internal workshops for a mixed crowd — developers,
+          testers, PMs, marketing, finance — in one room; by #5, a fifth of the audience came from outside
+          CSHARK (university students + industry partners). Workshops ran ~60 min, 40% theory and 60% hands-on.
+          Since the CSHARK Commit hackathon, colleagues take the stage to show how they built their own AI tools.
         </p>
 
         <!-- Stats -->
         <div id="stats" role="group" aria-label="Open mAIc in numbers" class="flex flex-wrap justify-center gap-8 mb-12 reveal">
           <div class="glass rounded-xl px-8 py-6 text-center min-w-[140px]">
-            <div class="stat-number text-primary" data-target="5" data-group="maic">5</div>
-            <div class="text-sm text-muted mt-1">meetups in 10 weeks</div>
+            <div class="stat-number text-primary" data-target="10" data-group="maic">10</div>
+            <div class="text-sm text-muted mt-1">editions since Feb 2026</div>
           </div>
           <div class="glass rounded-xl px-8 py-6 text-center min-w-[140px]">
             <div class="stat-number text-primary" data-target="195" data-group="maic">195</div>
-            <div class="text-sm text-muted mt-1">total attendees</div>
+            <div class="text-sm text-muted mt-1">attendees in #1–#5</div>
           </div>
           <div class="glass rounded-xl px-8 py-6 text-center min-w-[140px]">
             <div class="stat-number stat-positive" data-target="152" data-suffix="%" data-prefix="+" data-group="maic">+152%</div>
-            <div class="text-sm text-muted mt-1">growth to peak</div>
+            <div class="text-sm text-muted mt-1">growth #1 → #4</div>
           </div>
           <div class="glass rounded-xl px-8 py-6 text-center min-w-[140px]">
             <div class="stat-number text-primary" data-target="20" data-suffix="%" data-group="maic">20%</div>
-            <div class="text-sm text-muted mt-1">external audience</div>
+            <div class="text-sm text-muted mt-1">external audience at #5</div>
           </div>
         </div>
 
@@ -1289,13 +1393,63 @@
             <p class="text-sm text-secondary">Working with Claude Code as a daily-driver coding tool.</p>
           </a>
 
+          <!-- #6 Plugin Marketplace -->
+          <div class="glass workshop-card block p-5 rounded-xl">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="bg-indigo-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center">#6</span>
+              <h3 class="font-bold text-lg text-primary">Plugin Marketplace</h3>
+            </div>
+            <p class="text-xs text-muted mb-2">Q2 2026</p>
+            <p class="text-sm text-secondary">Sharing skills across the company through an internal plugin marketplace. Launched the “Our projects” demo segment.</p>
+          </div>
+
+          <!-- #7 MCP + Routines -->
+          <div class="glass workshop-card block p-5 rounded-xl">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="bg-indigo-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center">#7</span>
+              <h3 class="font-bold text-lg text-primary">MCP + Routines</h3>
+            </div>
+            <p class="text-xs text-muted mb-2">Jun 17, 2026 · all roles, no code</p>
+            <p class="text-sm text-secondary">Live MCP connectors (Slack, GitHub, Jira) and Routines. Everyone built a daily stand-up Routine posting to Slack.</p>
+          </div>
+
+          <!-- #8 MCP from the inside -->
+          <div class="glass workshop-card block p-5 rounded-xl">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="bg-indigo-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center">#8</span>
+              <h3 class="font-bold text-lg text-primary">MCP from the inside</h3>
+            </div>
+            <p class="text-xs text-muted mb-2">2026 · with Krzysztof Kulig</p>
+            <p class="text-sm text-secondary">How an MCP server works under the hood, built around an MCP travel assistant.</p>
+          </div>
+
+          <!-- #9 Safe Share -->
+          <div class="glass workshop-card block p-5 rounded-xl">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="bg-indigo-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center">#9</span>
+              <h3 class="font-bold text-lg text-primary">How Safe Share was built</h3>
+            </div>
+            <p class="text-xs text-muted mb-2">Oct 27, 2026 · talk + Q&amp;A</p>
+            <p class="text-sm text-secondary">Krzysztof Kulig (2nd place, CSHARK Commit) on building a local screen-masking tool with LLM agents, step by step, with an eval at every step.</p>
+          </div>
+
+          <!-- #10 Wayford -->
+          <div class="glass workshop-card block p-5 rounded-xl">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="bg-indigo-600 text-white text-xs font-bold min-w-6 h-6 px-1.5 rounded-full flex items-center justify-center">#10</span>
+              <h3 class="font-bold text-lg text-primary">How Wayford was built</h3>
+            </div>
+            <p class="text-xs text-muted mb-2">Nov 18, 2026 · talk + Q&amp;A</p>
+            <p class="text-sm text-secondary">The team that won CSHARK Commit on their agent that walks through an app as five personas, and on how they worked with agents as a team.</p>
+          </div>
+
           <!-- Upcoming -->
           <div class="glass block p-5 rounded-xl border-2 border-dashed border-indigo-400/30">
             <div class="flex items-center gap-2 mb-2">
               <span class="bg-gray-500 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center">+</span>
               <h3 class="font-bold text-lg text-primary">Coming up</h3>
             </div>
-            <p class="text-sm text-secondary">Projects & Custom Commands · Agents & Agentic Workflows · MCP Building · RAG Systems · Knowledge Management</p>
+            <p class="text-sm text-secondary">More teams showing how they build with AI. Next dates on LinkedIn.</p>
           </div>
 
         </div>
@@ -1417,6 +1571,7 @@
               <a href="#projects" class="text-secondary hover:text-primary transition">Projects</a>
               <a href="#open-skills" class="text-secondary hover:text-primary transition">Skills</a>
               <a href="#articles" class="text-secondary hover:text-primary transition">Articles</a>
+              <a href="#talks" class="text-secondary hover:text-primary transition">Talks</a>
               <a href="#workshops" class="text-secondary hover:text-primary transition">Workshops</a>
               <a href="#certifications" class="text-secondary hover:text-primary transition">Certs</a>
               <a href="#contact" class="text-secondary hover:text-primary transition">Contact</a>
