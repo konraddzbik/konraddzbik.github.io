@@ -911,7 +911,7 @@
                 <svg aria-hidden="true" focusable="false" class="w-5 h-5 text-indigo-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
                 <div>
                   <p class="font-semibold text-primary text-sm">Community</p>
-                  <p class="text-xs text-muted">5 meetups in 10 weeks · 195 attendees</p>
+                  <p class="text-xs text-muted">Open mAIc · 10 editions · 195+ attendees</p>
                 </div>
               </div>
               <div class="flex items-start gap-3">
@@ -938,11 +938,11 @@
     <section class="reveal" aria-label="Impact in numbers">
       <div id="impact-stats" class="flex flex-wrap justify-center gap-6 md:gap-8">
         <div class="glass rounded-xl px-8 py-6 text-center min-w-[140px]">
-          <div class="stat-number text-primary" data-target="7" data-group="impact">7</div>
-          <div class="text-sm text-muted mt-1">workshops delivered</div>
+          <div class="stat-number text-primary" data-target="12" data-group="impact">12</div>
+          <div class="text-sm text-muted mt-1">workshops &amp; meetups</div>
         </div>
         <div class="glass rounded-xl px-8 py-6 text-center min-w-[140px]">
-          <div class="stat-number text-primary" data-target="195" data-group="impact">195</div>
+          <div class="stat-number text-primary" data-target="195" data-suffix="+" data-group="impact">195+</div>
           <div class="text-sm text-muted mt-1">people trained</div>
         </div>
         <div class="glass rounded-xl px-8 py-6 text-center min-w-[140px]">
@@ -1280,7 +1280,7 @@
         <article class="glass workshop-card rounded-xl p-8">
           <h3 class="text-2xl font-bold text-primary mb-2">Mission 2 — Sovereign RAG on Bielik</h3>
           <p class="text-sm text-muted mb-4">
-            Date: TBD · hands-on · 3 hours · 30 participants
+            <time datetime="2026-05">May 2026</time> · Wroclaw · hands-on · 3 hours · 30 participants
           </p>
 
           <p class="text-secondary leading-relaxed mb-6">
@@ -1315,29 +1315,29 @@
       <div id="open-maic">
         <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-primary reveal"><span class="section-heading">Open mAIc Workshops</span></h2>
         <p class="text-center text-secondary mb-6 max-w-3xl mx-auto reveal">
-          5 meetups in 10 weeks. Started internal-only, ended with 20% external audience
-          (university students + industry partners).
-          Mixed crowd — developers, testers, PMs, marketing, finance — in one room.
-          ~60 min per session, 40% theory, 60% hands-on.
+          10 editions since February 2026. Started as internal workshops for a mixed crowd — developers,
+          testers, PMs, marketing, finance — in one room; by #5, a fifth of the audience came from outside
+          CSHARK (university students + industry partners). Workshops ran ~60 min, 40% theory and 60% hands-on.
+          Since the CSHARK Commit hackathon, colleagues take the stage to show how they built their own AI tools.
         </p>
 
         <!-- Stats -->
         <div id="stats" role="group" aria-label="Open mAIc in numbers" class="flex flex-wrap justify-center gap-8 mb-12 reveal">
           <div class="glass rounded-xl px-8 py-6 text-center min-w-[140px]">
-            <div class="stat-number text-primary" data-target="5" data-group="maic">5</div>
-            <div class="text-sm text-muted mt-1">meetups in 10 weeks</div>
+            <div class="stat-number text-primary" data-target="10" data-group="maic">10</div>
+            <div class="text-sm text-muted mt-1">editions since Feb 2026</div>
           </div>
           <div class="glass rounded-xl px-8 py-6 text-center min-w-[140px]">
             <div class="stat-number text-primary" data-target="195" data-group="maic">195</div>
-            <div class="text-sm text-muted mt-1">total attendees</div>
+            <div class="text-sm text-muted mt-1">attendees in #1–#5</div>
           </div>
           <div class="glass rounded-xl px-8 py-6 text-center min-w-[140px]">
             <div class="stat-number stat-positive" data-target="152" data-suffix="%" data-prefix="+" data-group="maic">+152%</div>
-            <div class="text-sm text-muted mt-1">growth to peak</div>
+            <div class="text-sm text-muted mt-1">growth #1 → #4</div>
           </div>
           <div class="glass rounded-xl px-8 py-6 text-center min-w-[140px]">
             <div class="stat-number text-primary" data-target="20" data-suffix="%" data-group="maic">20%</div>
-            <div class="text-sm text-muted mt-1">external audience</div>
+            <div class="text-sm text-muted mt-1">external audience at #5</div>
           </div>
         </div>
 
@@ -1393,13 +1393,63 @@
             <p class="text-sm text-secondary">Working with Claude Code as a daily-driver coding tool.</p>
           </a>
 
+          <!-- #6 Plugin Marketplace -->
+          <div class="glass workshop-card block p-5 rounded-xl">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="bg-indigo-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center">#6</span>
+              <h3 class="font-bold text-lg text-primary">Plugin Marketplace</h3>
+            </div>
+            <p class="text-xs text-muted mb-2">Q2 2026</p>
+            <p class="text-sm text-secondary">Sharing skills across the company through an internal plugin marketplace. Launched the “Our projects” demo segment.</p>
+          </div>
+
+          <!-- #7 MCP + Routines -->
+          <div class="glass workshop-card block p-5 rounded-xl">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="bg-indigo-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center">#7</span>
+              <h3 class="font-bold text-lg text-primary">MCP + Routines</h3>
+            </div>
+            <p class="text-xs text-muted mb-2">Jun 17, 2026 · all roles, no code</p>
+            <p class="text-sm text-secondary">Live MCP connectors (Slack, GitHub, Jira) and Routines. Everyone built a daily stand-up Routine posting to Slack.</p>
+          </div>
+
+          <!-- #8 MCP from the inside -->
+          <div class="glass workshop-card block p-5 rounded-xl">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="bg-indigo-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center">#8</span>
+              <h3 class="font-bold text-lg text-primary">MCP from the inside</h3>
+            </div>
+            <p class="text-xs text-muted mb-2">2026 · with Krzysztof Kulig</p>
+            <p class="text-sm text-secondary">How an MCP server works under the hood, built around an MCP travel assistant.</p>
+          </div>
+
+          <!-- #9 Safe Share -->
+          <div class="glass workshop-card block p-5 rounded-xl">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="bg-indigo-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center">#9</span>
+              <h3 class="font-bold text-lg text-primary">How Safe Share was built</h3>
+            </div>
+            <p class="text-xs text-muted mb-2">Oct 27, 2026 · talk + Q&amp;A</p>
+            <p class="text-sm text-secondary">Krzysztof Kulig (2nd place, CSHARK Commit) on building a local screen-masking tool with LLM agents, step by step, with an eval at every step.</p>
+          </div>
+
+          <!-- #10 Wayford -->
+          <div class="glass workshop-card block p-5 rounded-xl">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="bg-indigo-600 text-white text-xs font-bold min-w-6 h-6 px-1.5 rounded-full flex items-center justify-center">#10</span>
+              <h3 class="font-bold text-lg text-primary">How Wayford was built</h3>
+            </div>
+            <p class="text-xs text-muted mb-2">Nov 18, 2026 · talk + Q&amp;A</p>
+            <p class="text-sm text-secondary">The team that won CSHARK Commit on their agent that walks through an app as five personas, and on how they worked with agents as a team.</p>
+          </div>
+
           <!-- Upcoming -->
           <div class="glass block p-5 rounded-xl border-2 border-dashed border-indigo-400/30">
             <div class="flex items-center gap-2 mb-2">
               <span class="bg-gray-500 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center">+</span>
               <h3 class="font-bold text-lg text-primary">Coming up</h3>
             </div>
-            <p class="text-sm text-secondary">Projects & Custom Commands · Agents & Agentic Workflows · MCP Building · RAG Systems · Knowledge Management</p>
+            <p class="text-sm text-secondary">More teams showing how they build with AI. Next dates on LinkedIn.</p>
           </div>
 
         </div>
